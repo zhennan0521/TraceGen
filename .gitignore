@@ -1,0 +1,57 @@
+# --- 操作系统相关 ---
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Python 相关 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- 深度学习 & 机器学习 ---
+# 隐藏的实验记录（如 Tensorboard, WandB）
+wandb/
+runs/
+.tensorboard/
+
+# 数据与权重文件 (建议不上传，手动管理)
+data/
+datasets/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# --- 编辑器 & IDE ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- 编译 & 分发 ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+
+# --- 日志 ---
+*.log
+
+
+*.code-workspace
+check.json
